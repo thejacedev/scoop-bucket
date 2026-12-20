@@ -1,12 +1,12 @@
 {
-    "version": "4.4.0",
+    "version": "4.5.0",
     "description": "Open-source markdown editor with graph view, plugins, themes, Git/WebDAV sync and an MCP server",
     "homepage": "https://www.noteriv.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/thejacedev/Noteriv/releases/download/v4.4.0/Noteriv-4.4.0-windows-x64-portable.zip",
-            "hash": "b99623ed99f410490567073d6712ddc7da26cf64625b3e5cce3a68f13d6fb408"
+            "url": "https://github.com/thejacedev/Noteriv/releases/download/v4.5.0/Noteriv-4.5.0-windows-x64-portable.zip",
+            "hash": "522fc8e5a30138e6932f589b95a7199fda1765a3702431ad91d07f57a91595e4"
         }
     },
     "bin": "noteriv.exe",
